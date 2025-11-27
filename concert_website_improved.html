@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concert Night</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #111; color: #fff; line-height: 1.6; }
+
+        /* Navigatie */
+        nav { position: sticky; top: 0; background: #000; padding: 15px 20px; text-align: center; z-index: 1000; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        nav a:hover { color: #e91e63; }
+
+        header { background: url('https://images.unsplash.com/photo-1511379938547-c1f69419868d') center/cover; height: 60vh; display: flex; justify-content: center; align-items: center; text-align: center; }
+        header h1 { font-size: 4rem; text-shadow: 0 0 20px #000; animation: fadeIn 2s ease-in-out; }
+
+        section { padding: 60px 20px; max-width: 900px; margin: auto; }
+
+        h2 { margin-bottom: 15px; color: #e91e63; text-transform: uppercase; letter-spacing: 1px; }
+
+        .btn { display: inline-block; padding: 12px 25px; background: #e91e63; color: #fff; text-decoration: none; border-radius: 5px; margin-top: 20px; transition: 0.3s; }
+        .btn:hover { background: #ff2a78; }
+
+        .map { width: 100%; height: 300px; border: 0; border-radius: 8px; }
+
+        .review { background: #222; padding: 20px; margin: 10px 0; border-radius: 8px; }
+
+        img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+
+        footer { background: #000; padding: 20px; text-align: center; color: #aaa; margin-top: 40px; }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#special-guests">Special Guests</a>
+        <a href="#plattegrond">Plattegrond</a>
+        <a href="#contact">Contact</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#social">Social Media</a>
+    </nav>
+
+    <header id="home">
+        <h1>Live Concert Experience</h1>
+    </header>
+
+    <section>
+        <h2>Over het Concert</h2>
+        <p>Beleef een onvergetelijke avond met live muziek, spectaculaire lichteffecten en een unieke sfeer. Het concert brengt de grootste hits samen met nieuwe nummers voor een meeslepende ervaring.</p>
+        <a href="#tickets" class="btn">Koop Tickets</a>
+    </section>
+
+    <section id="special-guests">
+        <h2>Special Guests</h2>
+        <ul>
+            <li>DJ Thunderwave – internationaal bekende EDM artiest</li>
+            <li>Luna Vibes – populaire popzangeres</li>
+            <li>Rockline Band – legendarische rockgroep</li>
+            <li>MC Blaze – rap artiest die een exclusieve track dropt</li>
+        </ul>
+    </section>
+
+    <section id="plattegrond">
+        <h2>Plattegrond Locatie</h2>
+        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2461.7807019444045!2d4.899431!3d52.372759"></iframe>
+    </section>
+
+    <section id="tickets">
+        <h2>Tickets</h2>
+        <ul>
+            <li>Standaard Ticket – €39</li>
+            <li>VIP Ticket – €79</li>
+            <li>Backstage Pass – €129</li>
+        </ul>
+        <a href="#" class="btn">Bestel Nu</a>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: info-concert@eventmail.com</p>
+        <p>Telefoon: 06-12345678</p>
+    </section>
+
+    <section id="reviews">
+        <h2>Reviews</h2>
+        <div class="review">"Fantastische show! De sfeer was geweldig." – Anna</div>
+        <div class="review">"De special guests waren ongelooflijk goed!" – Mark</div>
+        <div class="review">"Beste concert dat ik ooit heb meegemaakt." – Sofia</div>
+    </section>
+
+    <section id="social">
+        <h2>Social Media</h2>
+        <ul>
+            <li>Instagram: @ConcertNightOfficial</li>
+            <li>Facebook: ConcertNightFB</li>
+            <li>TikTok: @ConcertNightTok</li>
+            <li>Twitter/X: @ConcertNightX</li>
+        </ul>
+    </section>
+
+    <section id="programma">
+        <h2>Programma</h2>
+        <ul>
+            <li>18:00 – Deuren open</li>
+            <li>19:00 – Voorprogramma door Rising Beats</li>
+            <li>20:00 – Hoofdact: Concert Night Live</li>
+            <li>22:00 – Special Guests optreden</li>
+            <li>23:00 – Afsluiting & Afterparty</li>
+        </ul>
+    </section>
+
+    <section id="gallery">
+        <h2>Foto & Video Galerij</h2>
+        <img src="https://images.unsplash.com/photo-1485579149621-3123dd979885">
+        <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629">
+        <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2">
+    </section>
+
+    <section id="merch">
+        <h2>Merchandise</h2>
+        <ul>
+            <li>Concert Night T-shirt – €25</li>
+            <li>Limited Edition Hoodie – €59</li>
+            <li>Poster Set – €10</li>
+            <li>Cap – €20</li>
+        </ul>
+    </section>
+
+    <section id="faq">
+        <h2>Veelgestelde Vragen (FAQ)</h2>
+        <p><strong>Mag ik mijn eigen drinken meenemen?</strong><br> Nee, dit is niet toegestaan vanwege veiligheidsregels.</p>
+        <p><strong>Is er parkeergelegenheid?</strong><br> Ja, er is een parkeerplaats op 5 minuten lopen.</p>
+        <p><strong>Is het concert geschikt voor jongeren?</strong><br> Ja, het event is toegankelijk voor alle leeftijden.</p>
+    </section>
+
+    <section id="newsletter">
+        <h2>Nieuwsbrief</h2>
+        <p>Blijf op de hoogte van toekomstige evenementen:</p>
+        <input type="email" placeholder="Vul je e-mail in" style="padding:10px; width:70%; border-radius:5px; border:none;">
+        <a href="#" class="btn">Aanmelden</a>
+    </section>
+
+    <footer>
+        © 2025 Concert Night. Alle rechten voorbehouden.
+    </footer>
+</body>
+</html>
